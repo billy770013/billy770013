@@ -41,10 +41,3 @@ Soignés, en français, simples à utiliser.</p>
     </td>
   </tr>
 </table>
-
-<br>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=billy770013&show_icons=true&hide_border=true&theme=dark&title_color=FFC74A&icon_color=FFC74A&text_color=c9d1d9&bg_color=0D1117">&nbsp;
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=billy770013&layout=compact&hide_border=true&theme=dark&title_color=FFC74A&text_color=c9d1d9&bg_color=0D1117">
-</p>
