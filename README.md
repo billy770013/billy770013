@@ -19,7 +19,7 @@ Soignés, en français, simples à utiliser.</p>
       <h3>🥇 BillyGold</h3>
       <img src="assets/billygold.png" width="100%"><br>
       <sub>Robot de trading sur l'or, l'argent et le bitcoin. Backtest, mode papier, tableau de bord PC + iPhone. Sans abonnement.</sub><br>
-      <sub><i>🔓 Bientôt ouvert</i></sub>
+      <sub><a href="https://github.com/billy770013/billygold">→ Voir le projet</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🎮 BillyPKG</h3>
