@@ -1,4 +1,4 @@
-<img src="https://img.shields.io/badge/BILLYTOOL-dea584?style=for-the-badge&logo=rust&logoColor=white%22%3E"
+ <img src="https://img.shields.io/badge/BILLYTOOL-dea584?style=for-the-badge&logo=rust&logoColor=white%22%3E">&nbsp;
 
 <p align="center">Je conçois des apps et des outils — du PC à l'iPhone.<br>
 Soignés, en français, simples à utiliser.</p>
