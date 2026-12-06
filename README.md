@@ -36,6 +36,12 @@ Soignés, en français, simples à utiliser.</p>
       <sub><a href="https://github.com/billy770013/cinecam-studio">→ Voir le projet</a></sub>
     </td>
     <td width="50%" valign="top">
+      <h3>🎮 Billy_Nvidia</h3>
+      <img src="assets/banniere.png" width="100%"><br>
+      <sub></sub><br>
+      <sub><a href="https://github.com/billy770013/Billy-Nvidia">→ Voir le projet</a></sub>
+    </td>
+    <td width="50%" valign="top">
       <h3>&nbsp;</h3>
       <br>
     </td>
