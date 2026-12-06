@@ -9,6 +9,7 @@ Soignés, en français, simples à utiliser.</p>
   <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white">&nbsp;
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">&nbsp;
   <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-édition%202021-dea584?style=for-the-badge&logo=rust&logoColor=white">
 </p>
 
 <br>
