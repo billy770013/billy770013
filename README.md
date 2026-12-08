@@ -68,16 +68,7 @@
       <img src="https://img.shields.io/badge/Windows-2563eb?style=flat-square&logo=windows11&logoColor=white"><br>
       <sub><a href="https://github.com/billy770013/cinecam-studio">→ Voir le projet</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>🧰 Dans l'atelier</h3>
-      <sub>Ce qui tourne chez moi sans être (encore) publié :</sub>
-      <ul>
-        <li><sub>📱 <b>Applis iPhone</b> natives : agenda d'artisan, recettes, télécommande du PC, compagnon de voiture.</sub></li>
-        <li><sub>🎞️ <b>BillyCut</b> : montage automatique de Shorts et TikTok par IA.</sub></li>
-        <li><sub>🖥️ <b>BillyOS</b> : tableau de bord de tous mes projets sur tablette.</sub></li>
-        <li><sub>🎮 <b>BillyController</b> : la manette PS5 sur PC, avec des profils par jeu.</sub></li>
-      </ul>
-    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
