@@ -88,10 +88,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=billy770013&bg_color=0d1117&color=828fff&line=5e6ad2&point=ffffff&area=true&area_color=5e6ad2&hide_border=true&custom_title=Mon%20activit%C3%A9" alt="Graphique d'activité" width="100%">
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/billy770013/billy770013/output/serpent-sombre.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/billy770013/billy770013/output/serpent.svg">
