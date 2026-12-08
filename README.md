@@ -36,11 +36,10 @@ Soignés, en français, simples à utiliser.</p>
       <sub><a href="https://github.com/billy770013/cinecam-studio">→ Voir le projet</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🎮 Billy_Nvidia</h3>
-      <img src="assets/banniere.png" width="100%"><br>
-      <img src="assets/config.png" width="100%"><br>
-      <sub></sub><br>
-      <sub><a href="https://github.com/billy770013/Billy-Nvidia">→ Voir le projet</a></sub>
+      <h3>🕹️ MultiGTAVI</h3>
+      <img src="assets/multigtavi.jpg" width="100%"><br>
+      <sub>Multijoueur maison à deux joueurs pour le portage GIMZZY : on se voit en jeu, à pied et en voiture, avec le vocal. Lanceur, mod et serveur, tout en open source.</sub><br>
+      <sub><a href="https://github.com/billy770013/MultiGTAVI">→ Voir le projet</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>&nbsp;</h3>
