@@ -53,22 +53,12 @@
       <sub><a href="https://github.com/billy770013/billygold">→ Voir le projet</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🕹️ MultiGTAVI</h3>
-      <img src="assets/multigtavi.jpg" width="100%" alt="Deux joueurs dans le même monde"><br>
-      <sub>Multijoueur maison à <b>deux joueurs</b> pour le portage GIMZZY : on se voit en jeu, à pied et en voiture, avec le vocal. Lanceur, mod et serveur en open source.</sub><br>
-      <img src="https://img.shields.io/badge/Rust-dea584?style=flat-square&logo=rust&logoColor=black"> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"><br>
-      <sub><a href="https://github.com/billy770013/MultiGTAVI">→ Voir le projet</a> · 🔎 <b>je cherche un 2ᵉ joueur pour tester !</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>🎬 CinéCam Studio</h3>
       <img src="assets/cinecam.png" width="100%" alt="CinéCam Studio"><br>
       <sub>Mouvements de caméra <b>cinématiques</b> pour Minecraft Bedrock. Appli Windows, aperçu en direct.</sub><br>
       <img src="https://img.shields.io/badge/Windows-2563eb?style=flat-square&logo=windows11&logoColor=white"><br>
       <sub><a href="https://github.com/billy770013/cinecam-studio">→ Voir le projet</a></sub>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
